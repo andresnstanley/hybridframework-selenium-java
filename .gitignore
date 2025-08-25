@@ -1,0 +1,37 @@
+# Archivos generados por el sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos generados por la compilación (Maven y Gradle)
+target/
+build/
+out/
+
+# Reportes de pruebas (Surefire, Allure, ExtentReports, etc.)
+test-output/
+surefire-reports/
+allure-results/
+allure-report/
+extent-reports/
+
+# Archivos de configuración de IDEs (IntelliJ, Eclipse, VSCode)
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Dependencias descargadas y archivos del sistema
+*.jar
+*.war
+*.ear
+
+# Archivos sensibles (¡NUNCA los subas!)
+*.properties
+credentials.json
+config.env

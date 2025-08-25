@@ -1,0 +1,7 @@
+<suite name="WebApp Test Suite" verbose="1">
+    <test name="Login Functionality Test">
+        <classes>
+            <class name="com.hybridframework.tests.LoginTest"/>
+        </classes>
+    </test>
+</suite>
